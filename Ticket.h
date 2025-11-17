@@ -14,7 +14,6 @@
  * This struct will use all public members for direct access.
  */
 struct Ticket {
-    // TODO: Add the data members for the Ticket struct here.
     std::string section;
     int row;
     int seat;

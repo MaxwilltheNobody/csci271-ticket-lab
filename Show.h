@@ -17,14 +17,12 @@
  */
 struct Show {
 private:
-    // TODO: Add the private data members here per Part 2b.
     std::string title;
     std::string venue;
     int showTime; // e.g., 1930 for 7:30 PM
 
 
 public:
-    // TODO: Add the *declarations* for the 6 public methods here (Part 2b).
     // --- Accessors (Getters) ---
     // These methods RETURN the value of private members
     std::string getTitle();

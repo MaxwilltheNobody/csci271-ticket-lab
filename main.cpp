@@ -39,28 +39,23 @@ void printTicketInfo(Show show, Ticket ticket) {
 
 
 int main() {
-    // TODO: Part 2d - Step 1: Create an instance of your Show struct.
     Show myShow;
 
 
-    // TODO: Part 2d - Step 2: Use the mutator (setter) methods to set its data.
     myShow.setTitle("Hamlet");
     myShow.setVenue("Sondheim Theatre");
     myShow.setShowTime(2000);
 
 
-    // TODO: Part 2d - Step 3: Create an instance of your Ticket struct.
     Ticket myTicket;
 
 
-    // TODO: Part 2d - Step 4: Use direct member access to set its data.
     myTicket.section = "Orchestra";
     myTicket.row = 5;
     myTicket.seat = 12;
     myTicket.price = 120.00;
 
 
-    // TODO: Part 2d - Step 5: Call the printTicketInfo function.
     // Pass in your Show and Ticket objects as arguments.
     printTicketInfo(myShow, myTicket);
 
